@@ -1,0 +1,82 @@
+
+
+/* Estilos básicos */
+body{
+	font-family: Arial, Helvetica, sans-serif;
+	background: #f0f0f0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 100vh;
+	margin: 0;
+}
+
+.calculadora{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 12px;
+	background: #8d8d8d;
+	width: 400px;
+	border: 1px solid rgb(236, 71, 173);
+	border-radius: 40px;
+	padding: 20px;
+	box-sizing: border-box;
+}
+
+.calculadora h1{
+	font-size: 36px;
+	color: rgb(255, 161, 235);
+	margin: 0;
+}
+
+#preencha{
+	color: white;
+	font-size: 18px;
+	margin: 0;
+}
+
+label{
+	color: rgb(245, 172, 220);
+	font-size: 16px;
+	align-self: flex-start;
+}
+
+input[type="number"]{
+	width: 300px;
+	height: 40px;
+	border-radius: 20px;
+	border: 1px solid  rgb(245, 172, 220);;
+	background: rgb(221, 212, 212);
+	color: rgb(0, 0, 0);
+	padding-left: 10px;
+	font-size: 14px;
+	outline: none;
+	box-sizing: border-box;
+}
+
+select{
+	width: 120px;
+	height: 34px;
+	border-radius: 8px;
+}
+
+button{
+	width: 160px;
+	height: 36px;
+	border-radius: 20px;
+	border: 1px solid  rgb(245, 172, 220);
+	background: white;
+	cursor: pointer;
+}
+
+#tela-resultado{
+	background: rgb(247, 0, 255);
+	padding: 10px;
+	border-radius: 10px;
+	border: 1px solid rgba(0,0,0,0.1);
+	color: white;
+	width: 100%;
+	text-align: center;
+	box-sizing: border-box;
+}
